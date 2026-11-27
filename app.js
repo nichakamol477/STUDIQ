@@ -2887,8 +2887,7 @@
     ["กรุณากรอกอีเมลก่อน","Please enter your email first."],
     ["รหัสผ่านทั้งสองช่องไม่ตรงกัน","Passwords do not match."],
     ["เปลี่ยนรหัสผ่านสำเร็จ กำลังเปิดพื้นที่การเรียนของคุณ…","Password updated. Loading your study space…"]
-  ];
-    ["ข้อมูลต้นแบบบันทึกในเบราว์เซอร์เครื่องนี้", "Prototype data is saved in this browser"],
+  ];    ["ข้อมูลต้นแบบบันทึกในเบราว์เซอร์เครื่องนี้", "Prototype data is saved in this browser"],
     ["รายการงาน โน้ต ธีม และการตั้งค่าจะอยู่ใน LocalStorage ของเบราว์เซอร์นี้ ยังไม่มีบัญชีผู้ใช้หรือการซิงก์ข้ามอุปกรณ์", "Tasks, notes, themes, and settings are stored in this browser's local storage. There is no account or cross-device sync yet."],
     ["ส่งออกข้อมูลสำรอง JSON", "Export JSON backup"],
     ["นำเข้าข้อมูลสำรอง JSON", "Import JSON backup"],
@@ -3275,8 +3274,7 @@
 
     const status=$("#cloudSyncStatus");
 
-    if(error){
-            if(status)status.textContent=currentLanguage==="en"?"Save status: cloud save failed — check Supabase setup and connection.":"สถานะการบันทึก: บันทึกออนไลน์ไม่สำเร็จ ตรวจการตั้งค่า Supabase และอินเทอร์เน็ต";
+    if(error){      if(status)status.textContent=currentLanguage==="en"?"Save status: cloud save failed — check Supabase setup and connection.":"สถานะการบันทึก: บันทึกออนไลน์ไม่สำเร็จ ตรวจการตั้งค่า Supabase และอินเทอร์เน็ต";
       const now=Date.now();if(now-lastCloudErrorAt>12000){showToast(currentLanguage==="en"?"Cloud save failed. Check your connection and Supabase setup.":"บันทึกออนไลน์ไม่สำเร็จ โปรดตรวจการเชื่อมต่อและการตั้งค่า Supabase");lastCloudErrorAt=now;}
     }else if(status)status.textContent=currentLanguage==="en"?"Save status: synced to your account.":"สถานะการบันทึก: ซิงก์กับบัญชีของคุณแล้ว";
     return {error};
