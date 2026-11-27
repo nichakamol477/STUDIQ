@@ -2609,8 +2609,8 @@
     ["บันทึกโน้ต", "Save note"],
     ["มองเห็นพัฒนาการจากข้อมูลจริงที่คุณบันทึกไว้", "See your progress from the data you record"],
     ["ส่งออกสรุป", "Export summary"],
-    ["งานเสร็จทั้งหมด", "Tasks completed"],    });
-  }
+    ["งานเสร็จทั้งหมด", "Tasks completed"]
+];
 
   function setLanguage(lang){
     currentLanguage=lang==="en"?"en":"th";
