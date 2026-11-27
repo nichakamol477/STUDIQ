@@ -3509,8 +3509,8 @@
     initializeApp();
   }
 
-})();    });
-  }
+})();
+});
 
   function setLanguage(lang){
     currentLanguage=lang==="en"?"en":"th";
